@@ -1,0 +1,15 @@
+# Daml build output
+.daml/
+*.dar
+
+# Secrets stay out of git
+.env
+.env.*
+!.env.example
+
+# Logs, editors and OS
+log/
+*.log
+.idea/
+.vscode/
+.DS_Store
